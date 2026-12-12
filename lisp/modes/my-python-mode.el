@@ -68,7 +68,7 @@
   (customize-set-variable 'python-indent-guess-indent-offset-verbose nil)
   (customize-set-variable 'python-shell-interpreter "ipython")
   (customize-set-variable 'python-shell-interpreter-args
-			  "-i --simple-prompt --InteractiveShell.display_page=True")
+			  "-i --simple-prompt --matplotlib=tk --InteractiveShell.display_page=True")
   (customize-set-variable 'python-shell-completion-native-enable t)
 
   (my-popper-add-reference "\\*pytest\\*.*")
