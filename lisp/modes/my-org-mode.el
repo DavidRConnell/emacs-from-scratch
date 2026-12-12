@@ -177,11 +177,6 @@
 (require 'org-appear)
 (add-hook 'org-mode-hook #'org-appear-mode)
 
-(autoload 'org-pomodoro "org-pomodoro")
-(my-local-leader-def
-  :keymaps 'org-mode-map
-  "c" 'org-pomodoro)
-
 (setq org-export-with-sub-superscripts '{})
 (setq org-export-in-background nil)
 (setq org-odt-preferred-output-format "odt")
