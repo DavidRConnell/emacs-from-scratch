@@ -30,6 +30,7 @@
 (require 'my-keybindings)
 
 (setq savehist-file (expand-file-name "savehist.el" my-var-dir))
+(setq trusted-content :all) ;; Needed or flymake will disable always.
 
 (require 'savehist)
 (require 'winner)
